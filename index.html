@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbearia Ton de Cristo · Grajaú, São Paulo</title>
+<meta name="description" content="Barbearia Ton de Cristo, na R. Santo Antônio de Ossela, 740, Parque Cocaia, Grajaú. Nota 4,9 no Google com 281 avaliações. Agende seu horário online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ac:255,255,255;--bg:#0b0b0c;--bg2:#121214;--card:#17171a;--line:#26262b;--gold:#ffffff;--gold2:#d4d4d8;--txt:#f4f4f5;--mut:#a1a1aa;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:15px;transition:.25s;cursor:pointer;border:0}
+.btn-gold{background:var(--gold);color:#111;box-shadow:0 10px 30px -8px rgba(var(--ac),.55)}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-ghost{border:1px solid #3a3a40;color:var(--txt)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.tag{display:inline-block;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:14px}
+h2{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(36px,5.5vw,62px);line-height:1.02;letter-spacing:.01em;text-transform:uppercase}
+h2 em{font-style:normal;color:var(--gold)}html[data-tema=bw] h2 em{color:transparent;-webkit-text-stroke:1.5px #fff}
+section{padding:110px 0}
+.lead{color:var(--mut);font-size:17px;max-width:560px;margin-top:16px}
+.prev{position:relative;z-index:70;background:var(--gold);color:#111;text-align:center;font-size:12.5px;font-weight:700;padding:7px 12px}
+.nav{position:sticky;top:0;z-index:50;transition:.3s;background:rgba(11,11,12,.6);backdrop-filter:blur(14px)}
+.nav.s{background:rgba(11,11,12,.9);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:12px}
+.mark{width:46px;height:46px;border-radius:12px;background:var(--gold);color:#111;display:grid;place-items:center;font-family:Anton;font-size:24px}
+.brand b{font-family:Anton;font-weight:400;font-size:20px;letter-spacing:.06em;text-transform:uppercase;display:block;line-height:1}
+.brand small{color:var(--mut);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.links{display:flex;gap:30px;font-size:14px;font-weight:500;color:#d4d4d8}
+.links a:hover{color:var(--gold)}
+.nav .btn{padding:11px 20px;font-size:14px}
+.hero{min-height:88vh;display:flex;align-items:center;position:relative;padding:70px 0 80px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(800px 500px at 80% 30%,rgba(var(--ac),.16),transparent 60%),radial-gradient(600px 400px at 10% 90%,rgba(var(--ac),.07),transparent 60%)}
+.big01{position:absolute;right:-3vw;top:50%;transform:translateY(-50%);font-family:Anton;font-size:clamp(260px,42vw,620px);line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(var(--ac),.18);user-select:none;pointer-events:none}
+.hero .wrap{position:relative}
+.pill{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.05);border:1px solid var(--line);padding:8px 16px 8px 10px;border-radius:999px;font-size:13.5px;color:#e4e4e7;width:fit-content}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(var(--ac),.2)}
+.hero h1{font-family:Anton;font-weight:400;font-size:clamp(54px,9vw,124px);line-height:.92;text-transform:uppercase;margin:26px 0 22px;max-width:900px}
+.hero h1 span{color:var(--gold)}html[data-tema=bw] .hero h1 span{color:transparent;-webkit-text-stroke:2px #fff}
+.hero p{color:#c4c4cc;font-size:clamp(16px,1.6vw,19px);max-width:540px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.hstats{display:flex;gap:44px;margin-top:56px;flex-wrap:wrap}
+.hstats div b{font-family:Anton;font-weight:400;font-size:40px;color:var(--gold);display:block;line-height:1}
+.hstats div span{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:.12em}
+.strip{background:var(--gold);color:#111;overflow:hidden;padding:16px 0;transform:rotate(-1.2deg);margin:-10px 0;position:relative;z-index:2;max-width:100%}
+.track{display:flex;gap:44px;width:max-content;animation:mq 30s linear infinite;font-family:Anton;font-size:22px;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.track i{font-style:normal;opacity:.5}
+@keyframes mq{to{transform:translateX(-50%)}}
+.svhead{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{background:var(--card);border:1px solid var(--line);color:#d4d4d8;padding:10px 18px;border-radius:999px;font:600 14px Inter;cursor:pointer}
+.tabs button.on{background:var(--gold);border-color:var(--gold);color:#111}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.sv{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:14px;transition:.25s;position:relative;overflow:hidden}
+.sv:hover{border-color:rgba(var(--ac),.5);transform:translateY(-3px)}
+.sv.feat{background:linear-gradient(160deg,#1d1d20,var(--card) 55%);border-color:rgba(var(--ac),.4)}
+.sv .badge{position:absolute;top:18px;right:18px;background:var(--gold);color:#111;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;letter-spacing:.06em;text-transform:uppercase}
+.sv h3{font-size:20px;font-weight:700}
+.sv .meta{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:13.5px}
+.sv .row{display:flex;align-items:end;justify-content:space-between;margin-top:auto}
+.sv .price{font-family:Anton;font-size:34px;line-height:1}
+.sv .price small{font-family:Inter;font-size:14px;color:var(--mut);margin-right:4px;font-weight:600}
+.sv button.pick{background:none;border:0;font:700 13.5px Inter;color:var(--gold);cursor:pointer;min-height:36px}
+.hide{display:none}
+.exp{background:var(--bg2);border-block:1px solid var(--line)}
+.exgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.amen{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.am{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.am svg{width:28px;height:28px;stroke:var(--gold);fill:none;stroke-width:1.8;margin-bottom:12px}
+.am b{display:block;font-size:16px;margin-bottom:4px}
+.am span{color:var(--mut);font-size:13.5px}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:50px}
+.bar{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px;display:flex;gap:24px;align-items:center}
+.av{width:92px;height:92px;flex:none;border-radius:50%;background:radial-gradient(circle at 30% 30%,#ffffff,#8a8a8f);display:grid;place-items:center;font-family:Anton;font-size:40px;color:#111}
+.bar h3{font-family:Anton;font-weight:400;font-size:32px;text-transform:uppercase}
+.bar p{color:var(--mut);font-size:14.5px;margin:4px 0 14px}
+.bar a{font-size:14px;font-weight:700;color:var(--gold)}
+.rvtop{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.score{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 24px}
+.score b{font-family:Anton;font-size:52px;font-weight:400;color:var(--gold);line-height:1}
+.score span{color:var(--mut);font-size:13.5px}
+.stars{color:var(--gold);letter-spacing:2px}
+.rvs{columns:3 300px;column-gap:16px}
+.rv{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:16px}
+.rv p{color:#d4d4d8;font-size:15px;margin:10px 0 0}
+.visit{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;margin-top:50px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px}
+.box h3{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.hrs li{list-style:none;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.hrs li:last-child{border:0}
+.hrs li.today{color:var(--gold);font-weight:700}
+.hrs li.off span:last-child{color:#71717a}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pay span{background:#222227;border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:13.5px}
+.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:420px;position:relative;background:radial-gradient(500px 300px at 70% 30%,rgba(var(--ac),.12),transparent 60%),repeating-linear-gradient(0deg,#141417 0 38px,#18181c 38px 40px),repeating-linear-gradient(90deg,transparent 0 58px,#1b1b20 58px 60px)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.6)}
+.addr{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(11,11,12,.92);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.addr b{display:block}
+.addr span{color:var(--mut);font-size:14px}
+.final{text-align:center;padding:130px 0;position:relative;overflow:hidden}
+.final:before{content:"S";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:Anton;font-size:min(60vw,560px);color:transparent;-webkit-text-stroke:2px rgba(var(--ac),.1);line-height:.8}
+.final .wrap{position:relative}
+.final h2{font-size:clamp(44px,8vw,96px)}
+.final .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:34px 0;color:#71717a;font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -6px rgba(37,211,102,.6)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.rev{opacity:0;transform:translateY(26px);transition:.8s cubic-bezier(.2,.7,.2,1)}
+.rev.in{opacity:1;transform:none}
+.bkg>*,.step,.tkt{min-width:0}
+.bkg{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;margin-top:44px;align-items:start}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.step+.step{margin-top:14px}
+.step h3{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;display:flex;gap:10px;align-items:center}
+.step h3 i{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--gold);color:#111;display:grid;place-items:center;font-size:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;background:#1f1f23;border:1px solid var(--line);color:#e4e4e7;padding:0 16px;border-radius:999px;font:600 14.5px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#111}
+.chip:disabled{opacity:.25;text-decoration:line-through;cursor:not-allowed}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x mandatory}
+.day{flex:none;scroll-snap-align:start;width:64px;padding:10px 0;border-radius:14px;background:#1f1f23;border:1px solid var(--line);color:#e4e4e7;cursor:pointer;font:600 12px Inter,sans-serif;text-transform:uppercase}
+.day b{display:block;font-family:Anton;font-weight:400;font-size:24px}
+.day[aria-pressed=true]{background:var(--gold);color:#111;border-color:var(--gold)}
+.day:disabled{opacity:.25;cursor:not-allowed}
+.times{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+.hint{color:var(--mut);font-size:14px}
+.fld{display:block;margin-bottom:12px}
+.fld span{display:block;font-size:13px;color:var(--mut);margin-bottom:6px}
+.fld input{width:100%;min-height:50px;background:#1f1f23;border:1px solid var(--line);border-radius:14px;padding:0 16px;color:var(--txt);font:16px Inter,sans-serif;outline:none}
+.fld input:focus{border-color:var(--gold)}
+.tkt{position:sticky;top:98px;background:linear-gradient(160deg,#1d1d20,var(--card) 60%);border:1px solid rgba(var(--ac),.4);border-radius:22px;padding:28px}
+.tkt h3{font-family:Anton;font-weight:400;font-size:30px;text-transform:uppercase;margin-bottom:16px}
+.tkt dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;font-size:15px;margin-bottom:18px}
+.tkt dt{color:var(--mut)}.tkt dd{text-align:right;font-weight:600}
+.tkt .tot{font-family:Anton;font-weight:400;font-size:34px;color:var(--gold)}
+.tkt .btn{width:100%;justify-content:center}
+.tkt .btn[aria-disabled=true]{opacity:.35;pointer-events:none;box-shadow:none}
+.msg{color:var(--mut);font-size:13.5px;margin-top:12px}
+.note{color:#71717a;font-size:12.5px;margin-top:22px}
+.btn:focus-visible,.chip:focus-visible,.day:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+@media(max-width:900px){.links{display:none}.exgrid,.visit,.bkg{grid-template-columns:1fr}.tkt{position:static}section{padding:80px 0}}
+@media(max-width:560px){.brand small{display:none}.mark{width:40px;height:40px;font-size:20px}.nav .btn{padding:10px 15px;font-size:13px}.hstats{gap:28px}.amen{grid-template-columns:1fr}.bar{flex-direction:column;text-align:center;padding:28px}.big01{opacity:.6}.btn{width:100%;justify-content:center}.nav .btn{width:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rev{opacity:1;transform:none}}
+
+.temas{position:fixed;left:16px;bottom:20px;z-index:65}
+.temas>button{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:999px;background:#fff;color:#111;font:700 14px Inter;border:0;cursor:pointer;box-shadow:0 10px 30px -8px rgba(0,0,0,.6)}
+.temas>button i{width:18px;height:18px;border-radius:50%;background:conic-gradient(#fff 0 25%,#f2b705 0 50%,#d62839 0 75%,#2f6fed 0)}
+.tpanel{position:absolute;left:0;bottom:60px;background:#17171a;border:1px solid #2e2e33;border-radius:18px;padding:16px;width:250px;box-shadow:0 20px 40px -10px rgba(0,0,0,.7)}
+.tpanel b{display:block;font-size:14px;margin-bottom:10px}
+.tpanel button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:0 12px;border-radius:12px;background:transparent;border:1px solid transparent;color:#e4e4e7;font:600 14px Inter;cursor:pointer;text-align:left}
+.tpanel button span{width:22px;height:22px;border-radius:50%;border:2px solid #3a3a40}
+.tpanel button.on{border-color:#555;background:#202024}
+</style>
+</head>
+<body>
+<div class="prev">Prévia feita para a Barbearia Ton de Cristo</div>
+<header class="nav" id="nav">
+ <div class="wrap">
+  <a href="#" class="brand"><div class="mark">TC</div><div><b>Ton de Cristo</b><small>Grajaú · SP</small></div></a>
+  <nav class="links"><a href="#servicos">Serviços</a><a href="#agendar">Agendar</a><a href="#barbeiros">Equipe</a><a href="#avaliacoes">Avaliações</a><a href="#visite">Localização</a></nav>
+  <a class="btn btn-gold" href="#agendar">Agendar</a>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="big01">TC</div>
+ <div class="wrap">
+  <div class="pill"><span class="dot"></span> Segunda a sábado · hora marcada</div>
+  <h1>Corte top,<br><span>ambiente</span><br>família.</h1>
+  <p>Nota 4,9 no Google com mais de 280 avaliações. Equipe nota 1.000, ambiente climatizado e acolhedor e preço justo do bairro. Marca seu horário aqui em menos de um minuto.</p>
+  <div class="cta">
+   <a class="btn btn-gold" href="#agendar">Agendar meu horário →</a>
+   <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+  </div>
+  <div class="hstats">
+   <div><b>4,9</b><span>Nota no Google</span></div>
+   <div><b>281</b><span>Avaliações</span></div>
+   <div><b>1 min</b><span>Pra agendar</span></div>
+  </div>
+ </div>
+</section>
+
+<div class="strip"><div class="track" id="track"></div></div>
+
+<section id="servicos">
+ <div class="wrap">
+  <div class="svhead rev">
+   <div><span class="tag">Serviços</span><h2>Escolha o seu<br><em>estilo</em></h2></div>
+   <div class="tabs" id="tabs">
+    <button class="on" data-f="all">Todos</button>
+    <button data-f="corte">Corte & Barba</button>
+    <button data-f="quimica">Química e extras</button>
+   </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Valores de exemplo para a prévia. A gente ajusta com a tabela de vocês.</p>
+ </div>
+</section>
+
+<section id="agendar" class="exp">
+ <div class="wrap">
+  <div class="rev"><span class="tag">Agendamento</span><h2>Marque em<br><em>4 toques</em></h2><p class="lead">Escolha o serviço, o barbeiro e o horário livre. O pedido chega direto no WhatsApp da Ton de Cristo.</p></div>
+  <div class="bkg">
+   <div>
+    <div class="step"><h3><i>1</i>Serviço</h3><div class="chips" id="pSvc"></div></div>
+    <div class="step"><h3><i>2</i>Barbeiro</h3><div class="chips" id="pBar"></div></div>
+    <div class="step"><h3><i>3</i>Dia e horário</h3><div class="days" id="pDay"></div><div style="height:14px"></div><div class="times" id="pTime"></div></div>
+    <div class="step"><h3><i>4</i>Seus dados</h3>
+     <label class="fld"><span>Nome</span><input id="nm" autocomplete="name" placeholder="Como te chamamos?"></label>
+     <label class="fld" style="margin:0"><span>WhatsApp</span><input id="tl" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000"></label>
+    </div>
+   </div>
+   <aside class="tkt" aria-live="polite">
+    <h3>Seu horário</h3>
+    <dl id="sum"></dl>
+    <a class="btn btn-gold" id="go" aria-disabled="true" target="_blank" rel="noopener">Confirmar pelo WhatsApp</a>
+    <p class="msg" id="msg"></p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section id="experiencia">
+ <div class="wrap exgrid">
+  <div class="rev">
+   <span class="tag">A casa</span>
+   <h2>Aqui é<br><em>família</em></h2>
+   <p class="lead">Quem corta na Ton de Cristo fala sempre a mesma coisa: atendimento excelente, equipe simpática, ambiente cristão e de família, e corte impecável com preço do bairro.</p>
+   <div class="cta"><a class="btn btn-gold" href="#agendar">Garantir meu horário</a></div>
+  </div>
+  <div class="amen rev">
+   <div class="am"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><b>Nota 4,9</b><span>281 avaliações no Google</span></div>
+   <div class="am"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>Hora marcada</b><span>Escolhe o horário e chega na hora</span></div>
+   <div class="am"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg><b>Ambiente climatizado</b><span>Acolhedor e de família</span></div>
+   <div class="am"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><b>Seg a sáb</b><span>Das 9h às 19h45</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="barbeiros" class="exp">
+ <div class="wrap">
+  <div class="rev"><span class="tag">Equipe</span><h2>Quem vai <em>cuidar</em><br>do seu visual</h2></div>
+  <div class="team" id="team"></div>
+ </div>
+</section>
+
+<section id="avaliacoes">
+ <div class="wrap">
+  <div class="rvtop rev">
+   <div><span class="tag">Avaliações</span><h2>Quem corta<br><em>aprova</em></h2></div>
+   <div class="score"><b>4,9</b><div><div class="stars">★★★★★</div><span>281 avaliações no Google</span></div></div>
+  </div>
+  <div class="rvs">
+   <div class="rv rev"><div class="stars">★★★★★</div><p>“Equipe top demais, atendimento excelente, profissionais nota 1.000. Ambiente família.”</p></div>
+   <div class="rv rev"><div class="stars">★★★★★</div><p>“Excelente atendimento, excelentes profissionais. Ambiente agradável e cristão.”</p></div>
+   <div class="rv rev"><div class="stars">★★★★★</div><p>“Meu marido corta o cabelo aqui há anos, ama o atendimento dos meninos e o corte fica impecável.”</p></div>
+   <div class="rv rev"><div class="stars">★★★★★</div><p>“Pessoal muito simpático e engraçado, tudo que precisamos numa barbearia.”</p></div>
+   <div class="rv rev"><div class="stars">★★★★★</div><p>“Até meu filho autista corta com eles. Rapaziada nota 10!”</p></div>
+   <div class="rv rev"><div class="stars">★★★★★</div><p>“Ambiente climatizado e aconchegante, tive uma experiência incrível. Super indico.”</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="visite">
+ <div class="wrap">
+  <div class="rev"><span class="tag">Visite</span><h2>Te esperamos<br>no <em>Grajaú</em></h2></div>
+  <div class="visit">
+   <div class="box rev">
+    <h3>Horário de atendimento</h3>
+    <ul class="hrs" id="hrs"></ul>
+    <h3 style="margin-top:28px">Formas de pagamento</h3>
+    <div class="pay"><span>PIX</span><span>Cartão</span><span>Dinheiro</span></div>
+   </div>
+   <div class="map rev">
+    <iframe title="Mapa da Barbearia Ton de Cristo" loading="lazy" src="https://www.google.com/maps?q=Barbearia+ton+de+cristo,+Rua+Santo+Ant%C3%B4nio+de+Ossela,+740+-+Parque+Cocaia,+S%C3%A3o+Paulo&output=embed"></iframe>
+    <div class="addr"><div><b>R. Santo Antônio de Ossela, 740</b><span>Parque Cocaia, Grajaú · São Paulo</span></div><a class="btn btn-gold" id="route" style="padding:11px 18px;font-size:14px;width:auto" target="_blank" rel="noopener">Como chegar</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap rev">
+  <span class="tag">Bora?</span>
+  <h2>Seu próximo corte<br>é na <em>Ton de Cristo</em></h2>
+  <p class="lead" style="margin:18px auto 0">Escolha o serviço, o barbeiro e o horário em menos de um minuto.</p>
+  <div class="cta">
+   <a class="btn btn-gold" href="#agendar">Agendar agora</a>
+   <a class="btn btn-ghost wa" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  </div>
+ </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Barbearia Ton de Cristo · R. Santo Antônio de Ossela, 740 · Grajaú, SP</span><span>(11) 99260-0721 · <a href="admin.html" style="color:inherit;text-decoration:underline">Área do barbeiro</a></span></div></footer>
+
+<div class="temas"><button type="button" id="tbtn" aria-expanded="false"><i></i>Escolher cores</button>
+<div class="tpanel" id="tpanel" hidden><b>Qual combinação você prefere?</b><div id="tlist"></div></div></div>
+<a class="fab wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<script>
+{
+const WA='5511992600721';
+const ADDR='Barbearia ton de cristo, Rua Santo Antônio de Ossela, 740 - Parque Cocaia, São Paulo - SP, 04850-160';
+const S=[['Corte','corte',30,40,'',0,0],['Cabelo e barba','corte',40,60,'Mais pedido',1,0],['Barba','corte',20,30,'',0,0],['Sobrancelha','corte',10,15,'',0,0],['Corte infantil','corte',25,30,'',0,0],['Pezinho','corte',10,15,'',0,0],['Pigmentação','quimica',25,20,'',0,0],['Luzes','quimica',60,90,'',0,1],['Platinado','quimica',null,120,'Destaque',1,0]];
+try{const o=JSON.parse(localStorage.getItem('tc_servicos')||'null');if(o)o.forEach((x,i)=>{if(S[i]){S[i][0]=x.n;S[i][2]=x.p;S[i][3]=x.d}else S.push([x.n,'quimica',x.p,x.d,'',0,0])})}catch(e){}
+const preco=s=>s[2]===null?'A combinar':(s[6]?'a partir de ':'')+'R$ '+s[2];
+const B=[{id:'to',n:'Ton',d:'Fundador da casa. Clientes de anos voltam pelo atendimento e pelo corte impecável.'},{id:'ke',n:'Kelvin',d:'Citado pelos clientes pelo atendimento simpático e pelo capricho no corte.'}];
+const HRS={0:null,1:[9,20],2:[9,19.75],3:[9,19.75],4:[9,19.75],5:[9,19.75],6:[9,19.75]};
+const WDN=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'],WD=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const $=s=>document.querySelector(s);
+const pad=n=>String(n).padStart(2,'0');const fh=x=>pad(Math.floor(x))+':'+pad(Math.round((x%1)*60));
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dur=m=>m>=60?(m%60?Math.floor(m/60)+'h'+pad(m%60):m/60+'h'):m+' min';
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+const st={sv:null,bar:null,day:null,t:null};
+const clock='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+$('#grid').innerHTML=S.map((s,i)=>`<div class="sv rev${s[5]?' feat':''}" data-c="${s[1]}">${s[4]?`<span class="badge">${s[4]}</span>`:''}<h3>${s[0]}</h3><div class="meta">${clock}${dur(s[3])}</div><div class="row"><div class="price">${s[2]===null?'<small>a combinar</small>':(s[6]?'<small>a partir de</small><br>':'')+'<small>R$</small>'+s[2]}</div><button type="button" class="pick" data-pick="${i}">Agendar →</button></div></div>`).join('');
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const f=b.dataset.f;document.querySelectorAll('.sv').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.c!==f))});
+$('#team').innerHTML=B.map(b=>`<div class="bar rev"><div class="av">${b.n[0]}</div><div><h3>${b.n}</h3><p>${b.d}</p><a href="#agendar" data-pbar="${b.id}">Agendar com o ${b.n} →</a></div></div>`).join('');
+const today=new Date().getDay();
+$('#hrs').innerHTML=[1,2,3,4,5,6,0].map(i=>`<li class="${i===today?'today':''}${HRS[i]?'':' off'}"><span>${WDN[i]}${i===today?' · hoje':''}</span><span>${HRS[i]?fh(HRS[i][0])+' – '+fh(HRS[i][1]):'Fechado'}</span></li>`).join('');
+const w=['Ton de Cristo','Corte','Barba','Sobrancelha','Família','Hora marcada','Grajaú','Nota 4,9'];
+$('#track').innerHTML=[...w,...w].map(x=>`<span>${x}</span><i>✦</i>`).join('');
+document.querySelectorAll('.wa').forEach(a=>a.href=wa('Olá! Vi o site da Ton de Cristo e queria tirar uma dúvida.'));
+$('#route').href='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(ADDR);
+const days=[];{const n=new Date();for(let i=0;i<14;i++)days.push(new Date(n.getFullYear(),n.getMonth(),n.getDate()+i))}
+function taken(bar,day){const out=[];const seed=(day.split('-').reduce((a,b)=>a+ +b,0)+bar.charCodeAt(0))%5;[[11,60],[13,30],[15,60],[17,30],[12,30],[18,45]].forEach(([h,m],i)=>{if((i+seed)%3===0)out.push([h*60,h*60+m])});return out}
+function slots(){if(st.sv===null||!st.bar||!st.day)return null;const d=new Date(st.day+'T12:00'),h=HRS[d.getDay()];if(!h)return[];const len=S[st.sv][3],bz=taken(st.bar,st.day),n=new Date(),isT=st.day===ymd(n),nm=n.getHours()*60+n.getMinutes(),r=[];for(let m=h[0]*60;m+len<=h[1]*60;m+=30)r.push([pad(Math.floor(m/60))+':'+pad(m%60),!bz.some(([a,b])=>m<b&&m+len>a)&&!(isT&&m<nm+30)]);return r}
+function render(){
+ $('#pSvc').innerHTML=S.map((s,i)=>`<button type="button" class="chip" data-sv="${i}" aria-pressed="${st.sv===i}">${s[0]} · ${s[2]===null?'a combinar':'R$'+s[2]}</button>`).join('');
+ $('#pBar').innerHTML=B.map(b=>`<button type="button" class="chip" data-bar="${b.id}" aria-pressed="${st.bar===b.id}">${b.n}</button>`).join('');
+ $('#pDay').innerHTML=days.map(d=>{const k=ymd(d),o=!!HRS[d.getDay()];return `<button type="button" class="day" data-day="${k}" aria-pressed="${st.day===k}" ${o?'':'disabled'}>${WD[d.getDay()]}<b>${d.getDate()}</b></button>`}).join('');
+ const sl=slots();
+ $('#pTime').innerHTML=sl===null?'<p class="hint">Escolha serviço, barbeiro e dia pra ver os horários livres.</p>':(sl.some(s=>s[1])?sl.map(([t,f])=>`<button type="button" class="chip" data-t="${t}" aria-pressed="${st.t===t}" ${f?'':'disabled'}>${t}</button>`).join(''):'<p class="hint">Sem horário livre nesse dia. Tenta outro dia.</p>');
+ summary()}
+function summary(){
+ const b=B.find(x=>x.id===st.bar),d=st.day?new Date(st.day+'T12:00'):null;
+ const rows=[['Serviço',st.sv!==null?S[st.sv][0]:'—'],['Barbeiro',b?b.n:'—'],['Dia',d?WDN[d.getDay()]+', '+pad(d.getDate())+'/'+pad(d.getMonth()+1):'—'],['Horário',st.t||'—']];
+ $('#sum').innerHTML=rows.map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')+`<dt>Total</dt><dd class="tot">${st.sv!==null?preco(S[st.sv]):'—'}</dd>`;
+ const nm=$('#nm').value.trim(),tl=$('#tl').value.replace(/\D/g,''),ok=st.sv!==null&&b&&d&&st.t&&nm.length>1&&tl.length>=10,go=$('#go');
+ go.setAttribute('aria-disabled',ok?'false':'true');
+ if(ok)go.href=wa(`Olá! Quero agendar na Ton de Cristo:\n• ${S[st.sv][0]}\n• Barbeiro: ${b.n}\n• ${WDN[d.getDay()]}, ${pad(d.getDate())}/${pad(d.getMonth()+1)} às ${st.t}\n• Nome: ${nm}\n• WhatsApp: ${$('#tl').value.trim()}`);else go.removeAttribute('href');
+ $('#msg').textContent=ok?'Abre o WhatsApp da Ton de Cristo com tudo preenchido. É só enviar.':'Falta: '+[st.sv===null&&'serviço',!b&&'barbeiro',!d&&'dia',!st.t&&'horário',nm.length<2&&'nome',tl.length<10&&'WhatsApp'].filter(Boolean).join(', ')+'.'}
+document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;
+ if(t.dataset.pick!==undefined){st.sv=+t.dataset.pick;st.t=null;render();$('#agendar').scrollIntoView({behavior:'smooth'})}
+ else if(t.dataset.pbar){st.bar=t.dataset.pbar;st.t=null;render()}
+ else if(t.dataset.sv!==undefined){st.sv=+t.dataset.sv;st.t=null;render()}
+ else if(t.dataset.bar){st.bar=t.dataset.bar;st.t=null;render()}
+ else if(t.dataset.day){st.day=t.dataset.day;st.t=null;render()}
+ else if(t.dataset.t){st.t=t.dataset.t;render()}});
+['nm','tl'].forEach(id=>$('#'+id).addEventListener('input',summary));
+$('#go').addEventListener('click',()=>{if($('#go').getAttribute('aria-disabled')!=='false')return;try{const d=new Date(st.day+'T12:00'),s=S[st.sv],q=JSON.parse(localStorage.getItem('tc_pedidos')||'[]');q.push({id:'s'+Date.now(),dia:st.day,h:st.t,cli:$('#nm').value.trim(),tel:$('#tl').value.trim(),sv:s[0],v:s[2]||0,dur:s[3]});localStorage.setItem('tc_pedidos',JSON.stringify(q))}catch(e){}});
+
+const TEMAS={bw:['Preto e branco','#ffffff','#d4d4d8','255,255,255'],gold:['Preto e dourado','#f2b705','#ffd54a','242,183,5'],red:['Preto e vermelho','#e03140','#ff5a67','224,49,64'],blue:['Preto e azul','#3b7bff','#6e9dff','59,123,255']};
+function tema(k){const t=TEMAS[k]||TEMAS.bw,r=document.documentElement;r.dataset.tema=k;r.style.setProperty('--gold',t[1]);r.style.setProperty('--gold2',t[2]);r.style.setProperty('--ac',t[3]);
+ try{localStorage.setItem('tc_tema',k)}catch(e){}
+ $('#tlist').innerHTML=Object.entries(TEMAS).map(([id,v])=>`<button type="button" data-tema="${id}" class="${id===k?'on':''}"><span style="background:${v[1]}"></span>${v[0]}</button>`).join('')}
+let t0='gold';try{t0=new URLSearchParams(location.search).get('tema')||localStorage.getItem('tc_tema')||'gold'}catch(e){}
+tema(TEMAS[t0]?t0:'bw');
+$('#tbtn').onclick=()=>{const p=$('#tpanel');p.hidden=!p.hidden;$('#tbtn').setAttribute('aria-expanded',String(!p.hidden))};
+$('#tlist').addEventListener('click',e=>{const b=e.target.closest('[data-tema]');if(b)tema(b.dataset.tema)});
+render();
+addEventListener('scroll',()=>$('#nav').classList.toggle('s',scrollY>30));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
