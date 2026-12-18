@@ -93,7 +93,7 @@ select.inp{appearance:none}
 </style>
 </head>
 <body>
-<div class="demo">Demonstração do painel · os dados abaixo são de exemplo</div>
+<div class="demo">Demonstração do painel · os dados abaixo são de exemplo · <a href="./" style="color:inherit">voltar pro site</a></div>
 
 <section class="login" id="login">
  <form class="lbox" id="lform">
@@ -109,7 +109,7 @@ select.inp{appearance:none}
 
 <div id="app" hidden>
  <header class="top">
-  <div class="topin"><div class="mark">TC</div><div><b>Ton de Cristo</b><small id="hello">Painel da barbearia</small></div><div class="sp"></div><a class="out" href="./">Ver site</a><button class="out" id="sair">Sair</button></div>
+  <div class="topin"><div class="mark">TC</div><div><b>Ton de Cristo</b><small id="hello">Painel da barbearia</small></div><div class="sp"></div><a class="out" href="./">Ver site</a></div>
   <nav class="tabs" id="tabs">
    <button data-v="hoje" class="on">Hoje</button><button data-v="agenda">Agenda</button><button data-v="clientes">Clientes</button><button data-v="servicos">Serviços e preços</button><button data-v="caixa">Faturamento</button>
   </nav>
@@ -219,7 +219,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t
 $('#modal').addEventListener('click',e=>{if(e.target.id==='modal')close()});
 function enter(){$('#login').hidden=true;$('#app').hidden=false;render()}
 $('#lform').onsubmit=e=>{e.preventDefault();if($('#pw').value===PASS){try{sessionStorage.setItem('tc_ok','1')}catch(e){}enter()}else{$('#lerr').textContent='Senha incorreta. Na demonstração é 1234.'}};
-try{if(sessionStorage.getItem('tc_ok'))enter()}catch(e){}
+enter();
 }
 </script>
 </body>
